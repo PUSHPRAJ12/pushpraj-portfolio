@@ -1,0 +1,49 @@
+# Pushpraj Singour
+
+> Portfolio of Pushpraj Singour — Computer Science student skilled in MERN Stack, React.js, C, C++, JavaScript, and Data Structures & Algorithms.
+
+## Contact
+
+- Name: Pushpraj Singour
+- Location: Indore, Madhya Pradesh
+- Phone: +91 9691039247
+- Email: pushprajsingour@gmail.com
+- GitHub: https://github.com/PUSHPRAJ12
+- LinkedIn: https://www.linkedin.com/in/pushpraj-singour-b73338294
+
+## Profile Summary
+
+Motivated Computer Science student with knowledge of MERN Stack, React.js, C, C++, and JavaScript. Skilled in building web applications and solving problems using Data Structures and Algorithms. Quick learner with interest in software development and new technologies.
+
+## Technical Skills
+
+- Programming Languages: C, C++, JavaScript
+- Frontend: HTML, CSS, React.js
+- Backend: Node.js, Express.js
+- Database: MySQL, MongoDB
+- Tools: Git, GitHub, VS Code
+
+## Projects
+
+- DINEZA - Smart QR Ordering System (MERN Stack, Completed): Smart QR-based restaurant ordering system with responsive digital menu access, menu browsing, cart management, order placement, and restaurant order management. Live preview: https://dineza-smart-qr-ordering-system.vercel.app
+- Online Examination System (MERN Stack): Web-based online examination platform with user authentication, exam management, result processing, and responsive interfaces for students and administrators.
+
+## Experience
+
+- Full Stack Developer Intern at Infograins Software Solutions Pvt. Ltd. (7 July 2026 – 31 October 2026, Completed): Worked across product flows and full-stack implementation using React, Vite, Redux Toolkit, Node.js, Express, MongoDB, JWT, Bcrypt, Cloudinary, Nodemailer, and Socket.IO.
+
+## Education
+
+- IPS Academy, Indore — B.Tech in Computer Science (2023–2027), CGPA: 8.3
+- Maharishi Vidya Mandir, Mandla, MP — Senior Secondary (12th), 2023, 70%
+- Maharishi Vidya Mandir, Mandla, MP — Secondary (10th), 2021, 87%
+
+## Certifications
+
+- Programming in C — NPTEL
+- Programming in Java — NPTEL
+- Mastering Data Structures & Algorithms using C/C++ — Udemy
+
+## Soft Skills
+
+Problem Solving, Team Collaboration, Communication Skills, Time Management, Adaptability
